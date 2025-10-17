@@ -1,0 +1,1 @@
+Ejecutar el script de la bd y ejecutar el proyecto
